@@ -1,0 +1,33 @@
+/* context-menu.css */
+
+.radix-context-menu-content {
+  z-index: 50;
+  min-width: 180px;
+  border-radius: 6px;
+  background-color: white;
+  padding: 4px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #374151;
+}
+
+.radix-context-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.radix-context-menu-item:hover {
+  background-color: #f3f4f6;
+}
+
+.radix-context-menu-separator {
+  height: 1px;
+  margin: 4px 0;
+  background-color: #e5e7eb;
+}
